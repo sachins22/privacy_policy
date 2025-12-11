@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Mathmatic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    /* Basic Reset and Variables */
+:root {
+    --primary-color: #007bff; /* Blue */
+    --secondary-color: #28a745; /* Green */
+    --text-color: #333;
+    --bg-color: #f4f7f6;
+    --card-bg: #ffffff;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 900px;
+    width: 100%;
+    background-color: var(--card-bg);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+/* Header Styling */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    border-bottom: 3px solid var(--primary-color);
+    padding-bottom: 20px;
+}
+
+header h1 {
+    color: var(--primary-color);
+    font-size: 2.5em;
+    margin-bottom: 5px;
+}
+
+header h2 {
+    color: #6c757d;
+    font-weight: 300;
+    margin-top: 0;
+}
+
+.developer {
+    font-size: 0.9em;
+    color: #666;
+    margin-top: 15px;
+}
+
+/* Section Styling */
+.policy-section {
+    margin-bottom: 30px;
+    padding: 20px;
+    border-left: 5px solid var(--secondary-color);
+    background-color: #f9f9f9;
+    border-radius: 4px;
+
+    /* Animation for modern feel */
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInSlide 0.5s ease-out forwards;
+}
+
+@keyframes fadeInSlide {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.policy-section h3 {
+    color: var(--secondary-color);
+    margin-top: 0;
+    font-size: 1.4em;
+    border-bottom: 1px dashed #ccc;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+/* Specific Data Collection Highlight */
+.data-collection {
+    background-color: #e6f7ff; /* Lighter blue background */
+    border-left-color: var(--primary-color);
+}
+
+.data-statement {
+    margin: 15px 0;
+    padding: 15px;
+    border: 1px solid #cce5ff;
+    border-radius: 6px;
+    background-color: #f0f8ff;
+}
+
+.highlight {
+    font-size: 1.1em;
+    color: #cc0000;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.5);
+}
+
+/* List Styling */
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+ul li {
+    margin-bottom: 10px;
+    padding-left: 25px;
+    position: relative;
+}
+
+ul li::before {
+    content: '✓';
+    color: var(--primary-color);
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/* Footer Styling */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    font-size: 0.9em;
+    color: #6c757d;
+}
+
+footer a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+</style>
+<body>
+    <div class="container">
+        <header>
+            <h1>Privacy Policy</h1>
+            <h2>General Math Studio App</h2>
+            <p class="developer">Developer: Sachin Saini | Email: ss22sachin@gmail.com</p>
+        </header>
+
+        <section class="policy-section data-collection">
+            <h3>1. Data Collection and Usage</h3>
+            <div class="data-statement">
+                <p><strong>The "Mathmatic" app is designed to be a completely private and self-contained utility.</strong></p>
+                <p class="highlight"><strong>We do not collect, store, or share any personal data or usage information from users.</strong></p>
+            </div>
+            <ul>
+                <li><strong>No Personal Information:</strong> We do not ask for, access, or track any personally identifiable information (e.g., name, email address, location, phone number).</li>
+                <li><strong>No Usage Data:</strong> The app does not transmit any information about how you use it. All calculations, Roman numeral generations, and game interactions are handled locally on your device.</li>
+            </ul>
+        </section>
+
+        <section class="policy-section">
+            <h3>2. Third-Party Services and APIs</h3>
+            <p>The "Mathmatic" app does not use any third-party APIs or external services for its core functionality (Roman Counting, Table Generation, Multiplication, and Games).</p>
+        </section>
+
+        <section class="policy-section">
+            <h3>3. Advertisements and Analytics</h3>
+            <p>The "Mathmatic" app contains <strong>no advertisements</strong> and uses <strong>no third-party analytics</strong> tools.</p>
+        </section>
+
+        <section class="policy-section">
+            <h3>4. Permissions</h3>
+            <p>The app requires minimal permissions, primarily those necessary for its internal operation on your device. It does not require access to your camera, microphone, contacts, or location.</p>
+        </section>
+
+        <section class="policy-section">
+            <h3>5. Changes to This Privacy Policy</h3>
+            <p>We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.</p>
+            <p>This policy is effective as of <strong>[Insert Date Today: December 11, 2025]</strong>.</p>
+        </section>
+
+        <footer>
+            <p>If you have any questions about this Privacy Policy, please contact the developer at <a href="mailto:ss22sachin@gmail.com">ss22sachin@gmail.com</a>.</p>
+        </footer>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const sections = document.querySelectorAll('.policy-section');
+            sections.forEach((section, index) => {
+                // Add a subtle delay to each section for a clean, modern fade-in effect
+                section.style.animationDelay = `${index * 0.1}s`;
+            });
+        });
+    </script>
+</body>
+</html>
